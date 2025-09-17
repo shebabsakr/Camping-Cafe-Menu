@@ -1,0 +1,96 @@
+body {
+  background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg); /* Background turns to a picture*/
+  font-family: sans-serif; /* Font Type*/
+  padding: 20px;
+}
+
+h1 {
+  font-size: 40px; 
+  margin-top: 0; /* Adds empty Space Above Content */
+  margin-bottom: 15px; /* Adds empty space below content*/
+}
+
+h2 {
+  font-size: 30px;
+}
+
+.established {
+  font-style: italic;
+}
+
+h1, h2, p {
+  text-align: center;
+}
+
+.menu {
+  width: 80%; /* 80% of the screen*/
+  background-color: burlywood;
+  margin-left: auto; /* Centers the menu*/
+  margin-right: auto; /* Centers the menu*/
+  padding: 20px; /* Spaces it 20px away from everything*/
+  max-width: 500px; /* The Max Width Of The Menu*/
+}
+
+img {
+  display: block; /* Turns to centerable object*/
+  margin-left: auto; /* Centres image*/
+  margin-right: auto; /* Centes image*/
+  margin-top: -25px; /* Space From Top*/
+}
+
+hr /* Visual Space*/ {
+  height: 10px; /* adding height to space*/
+  background-color: brown; /* Color of line*/
+  border-color: rgb(255, 0, 119); /* Edge Color*/
+}
+
+.bottom-line {
+  margin-top: 25px;
+}
+
+h1, h2 {
+  font-family: Impact, serif;
+}
+
+.item p {
+  display: inline-block;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+
+.flavor, .dessert {
+  text-align: left;
+  width: 75%;
+}
+
+.price {
+  text-align: right;
+  width: 25%;
+}
+
+/* FOOTER */
+
+footer {
+  font-size: 14px;
+}
+
+.address {
+  margin-bottom: 5px;
+}
+
+a {
+  color: black;
+}
+
+a:visited {
+  color: black;
+}
+
+a:hover {
+  color: brown;
+}
+
+a:active {
+  color: brown;
+}
